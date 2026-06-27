@@ -7,9 +7,9 @@ const ai = new GoogleGenAI({
     apiKey: process.env.GOOGLE_GENAI_API_KEY,
 });
 
-// Use gemini-2.5-flash-lite for cost-effective, fast structured output
-const MODEL = "gemini-2.5-flash-lite-preview-06-17";
-const MODEL_FALLBACK = "gemini-2.0-flash";
+// Use gemini-2.5-flash for stable and fast structured output
+const MODEL = "gemini-2.5-flash";
+const MODEL_FALLBACK = "gemini-1.5-flash";
 
 const interviewReportSchema = z.object({
     matchScore: z.number().describe("A score between 0 to 100 indicating how well the candidate's resume matches the job description, based on the analysis of the content and keywords in both documents."),
